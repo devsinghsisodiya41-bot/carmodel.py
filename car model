@@ -1,0 +1,10 @@
+carmodel={
+    "model": "BMW",
+    "year": 2020,
+    "color": "red",             
+}
+del carmodel["color"]
+print(carmodel) 
+for key in carmodel:
+    print(key, carmodel[key])   
+    
